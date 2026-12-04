@@ -68,7 +68,7 @@ export default function Plan() {
         </div>
 
         <div className="pl-price" aria-live="polite">
-          <b>{member ? '₩4,900' : '₩0'}</b>
+          <b>{member ? '₩2,999' : '₩0'}</b>
           <small>{member ? '월 · 구단 시즌권 회원은 무료' : '언제든 멤버십으로 바꿀 수 있어요'}</small>
         </div>
 

@@ -144,7 +144,7 @@ export default function Me() {
         <div className="me-plan">
           {plan === 'member' ? (
             <>
-              <b>DUGOUT 멤버십 · 월 4,900원</b>
+              <b>DUGOUT 멤버십 · 월 2,999원</b>
               <span>선수 메시지 보기 · 답장(메시지당 3회) · 공개 픽 기회</span>
             </>
           ) : (
